@@ -18,5 +18,5 @@ A collection of plugins for [**Revenge**](https://github.com/revenge-mod/revenge
 
 - **Multi Scrobbler**: 
 ```
-https://rksv.kmmiio99o.dev/multi-scrobbler
+https://pikapictured.github.io/random-plugins/multi-scrobbler/
 ```
