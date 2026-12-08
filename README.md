@@ -3,6 +3,9 @@
 A collection of plugins for [**Revenge**](https://github.com/revenge-mod/revenge-bundle)
 
 ## 📦 Available Plugins
+
+| Plugin | Description |
+| :--- | :--- |
 | **Multi Scrobbler** | Advanced scrobbling support for multiple music services |
 
 ## 🚀 Installation
